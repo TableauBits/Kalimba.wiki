@@ -1,5 +1,3 @@
-# Interface
-
 ## User
 
 ```typescript
