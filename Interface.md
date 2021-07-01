@@ -1,4 +1,16 @@
+## Message
+
+```typescript
+interface Message<T>
+{
+  event: string
+  data: T
+}
+```
+
 ## User
+
+
 
 ```typescript
 interface User {
@@ -6,9 +18,10 @@ interface User {
     email: string;
     displayName: string;
     photoURL: string;
+    roles: string[];
     // isAuthorized: [boolean, boolean];
     // timestamp: firebase.firestore.FieldValue;
 }
 ```
-`isAuthorized` et `timestamp` doivent être revu.
+`isAuthorized` et `timestamp` sont des propriétés de Matbay-Legacy et ne seront plus supporté.
 
