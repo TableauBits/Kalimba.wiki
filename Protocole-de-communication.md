@@ -26,8 +26,20 @@ interface User {
 `isAuthorized` et `timestamp` sont des propriétés de Matbay-Legacy et ne seront plus supporté.
 
 ### Requêtes WS
-|      Event      | Request parameters |     Response     |
-| :-------------: | :----------------: | ---------------- |
-|  USER-get-user  |    - uid: string   | - userInfo: User |
-
+<center>
+<table>
+  <tr>
+    <th>Event</th>
+    <th>Request parameters</th>
+    <th>Response</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>USER-get-user</td>
+    <td><ul><li>uid: string</li></ul></td>
+    <td><ul><li>userInfo: User</li></ul></td>
+    <td>Récupère les données d'un utilisateur</td>
+  </tr>
+</table>
+</center>
 
