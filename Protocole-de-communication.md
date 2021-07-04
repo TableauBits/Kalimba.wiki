@@ -1,10 +1,14 @@
 # Interfaces globales
 
-### Message
 ```ts
 interface Message<T> {
   event: string;
   data: T;
+}
+
+interface ResponseStatus {
+  success: boolean;
+  status: string;
 }
 ```
 
@@ -35,10 +39,28 @@ interface User {
     <th>Description</th>
   </tr>
   <tr>
-    <td>USER-get-user</td>
+    <td>USER-get-one</td>
     <td><ul><li>uid: string</li></ul></td>
     <td><ul><li>userInfo: User</li></ul></td>
     <td>Récupère les données d'un utilisateur</td>
+  </tr>
+  <tr>
+    <td>USER-get-many</td>
+    <td><ul><li>uids: string[]</li></ul></td>
+    <td><ul><li>userInfos: User[]</li></ul></td>
+    <td>Récupère les données des utilisateurs demandés</td>
+  </tr>
+  <tr>
+    <td>USER-get-all</td>
+    <td></td>
+    <td><ul><li>userInfos: User[]</li></ul></td>
+    <td>Récupère les données de tous les utilisateurs</td>
+  </tr>
+  <tr>
+    <td>USER-edit</td>
+    <td><ul><li>userData: User</li></ul></td>
+    <td><ul><li>response: ResponseStatus</li></ul></td>
+    <td>Modifie les données de l'utilisateur spécifié. En cas d'échec, rien n'est changé, et la raison est dans la réponse.</td>
   </tr>
 </table>
 </center>
