@@ -18,6 +18,12 @@ interface ResponseStatus {
 Lors de la la connexion, le client doit communiquer au serveur son identité, par le biais de la connexion WebSocket établie. Pour ce faire, il doit envoyer un message du type ci-dessous. Tout autre message sera ignoré tant que cette information ne sera pas donnée.
 
 <table>
+  <colgroup>
+    <col width="16%" />
+    <col width="19%" />
+    <col width="19%" />
+    <col width="46%" />
+  </colgroup>
   <tr>
     <th>Event</th>
     <th>Request parameters</th>
@@ -32,7 +38,8 @@ Lors de la la connexion, le client doit communiquer au serveur son identité, pa
   </tr>
 </table>
 
-## Informations utilisateur
+## Informations des utilisateurs
+
 ### Interface
 ```ts
 interface User {
@@ -45,10 +52,16 @@ interface User {
     // timestamp: firebase.firestore.FieldValue;
 }
 ```
-`isAuthorized` et `timestamp` sont des propriétés de Matbay-Legacy et ne seront plus supporté.
+`isAuthorized` et `timestamp` sont des propriétés de Matbay-Legacy et ne seront plus supportées dans Matbay-Yatga:Kalimba. Le niveau d'autorisation d'un utilisateur sera maintenant déterminé par ses rôles et l'utilisation d'un timestamp pour gérer le nombre d'édition du profil n'est plus nécessaire.
 
 ### Requêtes WS
 <table>
+  <colgroup>
+    <col width="16%" />
+    <col width="19%" />
+    <col width="19%" />
+    <col width="46%" />
+  </colgroup>
   <tr>
     <th>Event</th>
     <th>Request parameters</th>
