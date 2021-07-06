@@ -34,7 +34,7 @@ Lors de la la connexion, le client doit communiquer au serveur son identité, pa
     <td>CLIENT-authenticate</td>
     <td><ul><li>idToken: string</li></ul></td>
     <td><ul><li>response: ResponseStatus</li></ul></td>
-    <td>Identifie l'utilisateur auprès du serveur</td>
+    <td>Identifie l'utilisateur auprès du serveur. En cas de succès, le uid est dans `response.status`</td>
   </tr>
 </table>
 
