@@ -96,7 +96,7 @@ interface User {
     <td>USER-new</td>
     <td><ul><li>userData: User</li></ul></td>
     <td><ul><li>response: ResponseStatus</li></ul></td>
-    <td>Créé un nouveau utilisateur à partir des données passées. En cas d'échec, rien n'est changé, et la raison est dans la réponse.</td>
+    <td>Crée un nouvel utilisateur à partir des données passées. En cas d'échec, rien n'est changé, et la raison est dans la réponse.</td>
   </tr>
 </table>
 
