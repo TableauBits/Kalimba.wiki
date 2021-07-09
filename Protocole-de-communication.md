@@ -92,5 +92,11 @@ interface User {
     <td><ul><li>response: ResponseStatus</li></ul></td>
     <td>Modifie les données de l'utilisateur spécifié. En cas d'échec, rien n'est changé, et la raison est dans la réponse.</td>
   </tr>
+  <tr>
+    <td>USER-new</td>
+    <td><ul><li>userData: User</li></ul></td>
+    <td><ul><li>response: ResponseStatus</li></ul></td>
+    <td>Créé un nouveau utilisateur à partir des données passées. En cas d'échec, rien n'est changé, et la raison est dans la réponse.</td>
+  </tr>
 </table>
 
