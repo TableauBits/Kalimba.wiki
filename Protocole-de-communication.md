@@ -17,6 +17,8 @@ interface ResponseStatus {
 ## Connexion de l'utilisateur
 Lors de la la connexion, le client doit communiquer au serveur son identité, par le biais de la connexion WebSocket établie. Pour ce faire, il doit envoyer un message du type ci-dessous. Tout autre message sera ignoré tant que cette information ne sera pas donnée.
 
+Une fois connecté, l'utilisateur émet un message `ping` toute les 30s pour conserver son WebSocket avec le serveur.
+
 <table>
   <colgroup>
     <col width="16%" />
@@ -35,6 +37,12 @@ Lors de la la connexion, le client doit communiquer au serveur son identité, pa
     <td><ul><li>idToken: string</li></ul></td>
     <td><ul><li>response: ResponseStatus</li></ul></td>
     <td>Identifie l'utilisateur auprès du serveur. En cas de succès, l'uid de l'utilisateur est renvoyé dans le statut de la réponse. </td>
+  </tr>
+  <tr>
+    <td>CLIENT-ping</td>
+    <td><ul><li>data: string</li></ul></td>
+    <td></td>
+    <td> Maintient la connexion WebSocket avec le serveur. </td>
   </tr>
 </table>
 
