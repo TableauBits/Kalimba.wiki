@@ -77,16 +77,10 @@ interface User {
     <th>Description</th>
   </tr>
   <tr>
-    <td>USER-get-one</td>
-    <td><ul><li>uid: string</li></ul></td>
-    <td><ul><li>userInfo: User</li></ul></td>
-    <td>Récupère les données d'un utilisateur</td>
-  </tr>
-  <tr>
-    <td>USER-get-many</td>
+    <td>USER-get</td>
     <td><ul><li>uids: string[]</li></ul></td>
     <td><ul><li>userInfos: User[]</li></ul></td>
-    <td>Récupère les données des utilisateurs demandés</td>
+    <td>Récupère les données de tous les utilisteurs dont les uids sont spécifiés</td>
   </tr>
   <tr>
     <td>USER-get-all</td>
