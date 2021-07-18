@@ -81,14 +81,14 @@ interface User {
   <tr>
     <td>USER-get</td>
     <td><ul><li>uids: string[]</li></ul></td>
-    <td><ul><li>userInfos: User[]</li></ul></td>
+    <td></td>
     <td><ul>(USER-update)<li>userInfo: User</li></ul></td>
     <td>Récupère les données de tous les utilisteurs dont les uids sont spécifiés</td>
   </tr>
   <tr>
     <td>USER-get-all</td>
     <td></td>
-    <td><ul><li>userInfos: User[]</li></ul></td>
+    <td></td>
     <td><ul>(USER-update)<li>userInfo: User</li></ul></td>
     <td>Récupère les données de tous les utilisateurs</td>
   </tr>
