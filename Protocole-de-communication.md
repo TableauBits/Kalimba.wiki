@@ -56,6 +56,7 @@ interface User {
     displayName: string;
     photoURL: string;
     roles: string[];
+    description: string;
     // isAuthorized: [boolean, boolean];
     // timestamp: firebase.firestore.FieldValue;
 }
