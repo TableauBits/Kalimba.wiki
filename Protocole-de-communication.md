@@ -107,5 +107,12 @@ interface User {
     <td></td>
     <td>Crée un nouvel utilisateur à partir des données passées.</td>
   </tr>
+  <tr>
+    <td>USER-unsubscribe</td>
+    <td><ul><li>uids: string[]</li></ul></td>
+    <td></td>
+    <td></td>
+    <td>Stoppe les mises à jours pour les utilisateurs dont les uids sont spécifiés.</td>
+  </tr>
 </table>
 
