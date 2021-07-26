@@ -116,3 +116,72 @@ interface User {
   </tr>
 </table>
 
+## Informations des constitutions
+
+### Interface
+```ts
+  interface Constitution {
+  id: string;
+  season: number;
+  part: number;
+  name: string;
+  isPublic: boolean;
+  anonymousLevel: number;  // enum AnonymousLevel (0: rien | 1: le nom des utilisateurs | 2: tout sauf le son)
+  type: number;            // enum ConstitutionType
+  state: number;
+
+  users: string[];      // user[0] est le président
+  numberOfSongsPerUser: number;
+  // Les votes sont dans une collection à part
+  // Les chansons sont dans une collection à part
+
+  // Winner (Chanson et Utilisateur) sont inutiles à sauvegarder car calculé par Yatga lors de l'affichage des résultats 
+}
+```
+Les votes et les chansons seront disponible à partir de collection à part (respectivement `votes` et `songs`), se situant sur le même chemin que la constitution sur Firebase.
+
+### Requêtes WS
+<table>
+  <colgroup>
+    <col width="16%" />
+    <col width="12%" />
+    <col width="12%" />
+    <col width="18%" />
+    <col width="42%" />
+  </colgroup>
+  <tr>
+    <th>Event</th>
+    <th>Request parameters</th>
+    <th>Response</th>
+    <th>Subscribe Response</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>CST-get</td>
+    <td><ul><li>ids: string[]</li></ul></td>
+    <td></td>
+    <td><ul>(CST-update)<li>cstInfo: Constitution</li></ul></td>
+    <td>Récupère les données de tous les constitutions dont les ids sont spécifiés</td>
+  </tr>
+  <tr>
+    <td>CST-get-from-user</td>
+    <td><ul><li>uid: string</li></ul></td>
+    <td></td>
+    <td><ul>(CST-update)<li>cstInfo: Constitution</li></ul></td>
+    <td>Récupère toutes les constitutions qu'un utilisateur a accès</td>
+  </tr>
+  <tr>
+    <td>CST-create</td>
+    <td><ul><li>cstData: Constitution</li></ul></td>
+    <td></td>
+    <td></td>
+    <td>Crée une nouvelle constitution à partir des données passées.</td>
+  </tr>
+  <tr>
+    <td>CST-unsubscribe</td>
+    <td><ul><li>ids: string[]</li></ul></td>
+    <td></td>
+    <td></td>
+    <td>Stoppe les mises à jours pour les constitutions dont les ids sont spécifiés.</td>
+  </tr>
+</table>
