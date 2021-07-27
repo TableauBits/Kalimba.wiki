@@ -120,7 +120,7 @@ interface User {
 
 ### Interface
 ```ts
-  interface Constitution {
+interface Constitution {
   id: string;
   season: number;
   part: number;
