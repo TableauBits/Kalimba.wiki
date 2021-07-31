@@ -165,10 +165,10 @@ Les votes et les chansons seront disponible à partir de collection à part (res
   </tr>
   <tr>
     <td>CST-get-from-user</td>
-    <td><ul><li>uid: string</li></ul></td>
+    <td></td>
     <td></td>
     <td><ul>(CST-update)<li>cstInfo: Constitution</li></ul></td>
-    <td>Récupère toutes les constitutions qu'un utilisateur a accès</td>
+    <td>Récupère toutes les constitutions auxquelles l'utilisateur utilisateur a accès</td>
   </tr>
   <tr>
     <td>CST-create</td>
