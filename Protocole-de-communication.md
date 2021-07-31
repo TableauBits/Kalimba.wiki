@@ -174,7 +174,7 @@ Les votes et les chansons seront disponible à partir de collection à part (res
     <td>CST-create</td>
     <td><ul><li>cstData: Constitution</li></ul></td>
     <td></td>
-    <td></td>
+    <td><ul>(CST-update)<li>cstInfo: Constitution</li></ul></td>
     <td>Crée une nouvelle constitution à partir des données passées.</td>
   </tr>
   <tr>
