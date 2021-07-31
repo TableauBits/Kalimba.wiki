@@ -184,4 +184,11 @@ Les votes et les chansons seront disponible à partir de collection à part (res
     <td></td>
     <td>Stoppe les mises à jours pour les constitutions dont les ids sont spécifiés.</td>
   </tr>
+  <tr>
+    <td>CST-join</td>
+    <td><ul><li>uid: string</li> <li>id: string</li></ul></td>
+    <td></td>
+    <td></td>
+    <td> Ajoute l'uid spécifié à la liste des utilisateurs de la constitution</td>
+  </tr>
 </table>
