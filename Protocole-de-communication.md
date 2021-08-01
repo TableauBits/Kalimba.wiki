@@ -129,8 +129,10 @@ interface Constitution {
   anonymousLevel: number;  // enum AnonymousLevel (0: rien | 1: le nom des utilisateurs | 2: tout sauf le son)
   type: number;            // enum ConstitutionType
   state: number;
+  playlistLink: string;
 
   users: string[];      // user[0] est le président
+  maxUserCount: number;
   numberOfSongsPerUser: number;
   // Les votes sont dans une collection à part
   // Les chansons sont dans une collection à part
