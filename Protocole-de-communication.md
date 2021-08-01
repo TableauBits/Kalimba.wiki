@@ -178,17 +178,17 @@ Les votes et les chansons seront disponible à partir de collection à part (res
     <td>Crée une nouvelle constitution à partir des données passées.</td>
   </tr>
   <tr>
+    <td>CST-join</td>
+    <td><ul><li>id: string</li></ul></td>
+    <td></td>
+    <td></td>
+    <td> Ajoute l'utilisateur à la liste des utilisateurs de la constitution</td>
+  </tr>
+  <tr>
     <td>CST-unsubscribe</td>
     <td><ul><li>ids: string[]</li></ul></td>
     <td></td>
     <td></td>
     <td>Stoppe les mises à jours pour les constitutions dont les ids sont spécifiés.</td>
-  </tr>
-  <tr>
-    <td>CST-join</td>
-    <td><ul><li>uid: string</li> <li>id: string</li></ul></td>
-    <td></td>
-    <td></td>
-    <td> Ajoute l'uid spécifié à la liste des utilisateurs de la constitution</td>
   </tr>
 </table>
