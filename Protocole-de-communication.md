@@ -134,13 +134,9 @@ interface Constitution {
   users: string[];      // user[0] est le président
   maxUserCount: number;
   numberOfSongsPerUser: number;
-  // Les votes sont dans une collection à part
-  // Les chansons sont dans une collection à part
-
-  // Winner (Chanson et Utilisateur) sont inutiles à sauvegarder car calculé par Yatga lors de l'affichage des résultats 
 }
 ```
-Les votes et les chansons seront disponible à partir de collection à part (respectivement `votes` et `songs`), se situant sur le même chemin que la constitution sur Firebase.
+Les votes et les chansons seront disponible à partir de collection à part (respectivement `votes` et `songs`), se situant sur le même chemin que la constitution sur Firebase. Contrairement à Matbay-Legacy, on ne stocke plus le gagnant et la chanson gagnante.
 
 ### Requêtes WS
 <table>
@@ -194,3 +190,20 @@ Les votes et les chansons seront disponible à partir de collection à part (res
     <td>Stoppe les mises à jours pour les constitutions dont les ids sont spécifiés.</td>
   </tr>
 </table>
+
+## Informations des chansons 
+
+Les chansons sont stockés dans une sous-collection d'une constitution.
+
+### Interface
+
+```ts
+interface Song {
+    id: number
+    title: string;     // shortTitle sur Matbay-Legacy
+    platform: number;  // enum SongPlateform
+    url: string;
+    user: string;      // patron sur Matbay-Legacy
+    author: string;
+}
+```
