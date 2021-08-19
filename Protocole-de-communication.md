@@ -207,3 +207,30 @@ interface Song {
     author: string;
 }
 ```
+
+## Modération
+
+### Requêtes WS
+<table>
+  <colgroup>
+    <col width="16%" />
+    <col width="12%" />
+    <col width="12%" />
+    <col width="18%" />
+    <col width="42%" />
+  </colgroup>
+  <tr>
+    <th>Event</th>
+    <th>Request parameters</th>
+    <th>Response</th>
+    <th>Subscribe Response</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>MOD-kick</td>
+    <td><ul><li>uid: string</li><li>cstId: string</li></ul></td>
+    <td><ul><li>result: ResponseStatus</li></ul></td>
+    <td></td>
+    <td>Supprime toutes les informations d'un utilisateur dans une constitution</td>
+  </tr>
+</table>
