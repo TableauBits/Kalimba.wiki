@@ -233,4 +233,11 @@ interface Song {
     <td></td>
     <td>Supprime toutes les informations d'un utilisateur dans une constitution</td>
   </tr>
+  <tr>
+    <td>MOD-neutralize</td>
+    <td><ul><li>uid: string</li><li>cstId: string</li></ul></td>
+    <td><ul><li>result: ResponseStatus</li></ul></td>
+    <td></td>
+    <td>Ajoute/Modifie tous les votes d'un utilisateur à 5</td>
+  </tr>
 </table>
