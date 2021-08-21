@@ -240,4 +240,11 @@ interface Song {
     <td></td>
     <td>Ajoute/Modifie tous les votes d'un utilisateur à 5</td>
   </tr>
+  <tr>
+    <td>MOD-clone</td>
+    <td><ul><li>cstId: string</li></ul></td>
+    <td><ul><li>result: ResponseStatus</li></ul></td>
+    <td></td>
+    <td>Clone une constitution en entier</td>
+  </tr>
 </table>
