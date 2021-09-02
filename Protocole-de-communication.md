@@ -208,6 +208,52 @@ interface Song {
 }
 ```
 
+### Requêtes WS
+<table>
+  <colgroup>
+    <col width="16%" />
+    <col width="12%" />
+    <col width="12%" />
+    <col width="18%" />
+    <col width="42%" />
+  </colgroup>
+  <tr>
+    <th>Event</th>
+    <th>Request parameters</th>
+    <th>Response</th>
+    <th>Subscribe Response</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>SONG-add</td>
+    <td><ul><li>cstId: string</li><li>songData: Song</li></ul></td>
+    <td><ul><li>result: ResponseStatus</li></ul></td>
+    <td></td>
+    <td> Ajoute une chanson dans une constitution. Une réponse donnera si la requête est un succès ou non. </td>
+  </tr>
+  <tr>
+    <td>SONG-remove</td>
+    <td><ul><li>cstId: string</li><li>songID: number</li></ul></td>
+    <td><ul><li>result: ResponseStatus</li></ul></td>
+    <td></td>
+    <td> Supprime une chanson dans une constitution. L'utilisateur peut seulement supprimer ses propres chansons. Une réponse donnera si la requête est un succès ou non. </td>
+  </tr>
+  <tr>
+    <td>SONG-get-user</td>
+    <td><ul><li>cstId: string</li><li>uid: id</li></ul></td>
+    <td></td>
+    <td><ul><li>songInfo: Song</li></ul></td>
+    <td> Abonne l'utilisateur aux chansons d'un utilisateur. Il doit être membre de la constitution.</td>
+  </tr>
+  <tr>
+    <td>SONG-get-all</td>
+    <td><ul><li>cstId: string</li></ul></td>
+    <td></td>
+    <td><ul><li>songInfo: Song</li></ul></td>
+    <td> Abonne l'utilisateur aux chansons d'une constitution. Il doit être membre de la constitution. </td>
+  </tr>
+</table>
+
 ## Modération
 
 ### Requêtes WS
