@@ -201,7 +201,7 @@ Les chansons sont stockés dans une sous-collection d'une constitution.
 interface Song {
     id: number
     title: string;     // shortTitle sur Matbay-Legacy
-    platform: number;  // enum SongPlateform
+    platform: number;  // enum SongPlatform
     url: string;
     user: string;      // patron sur Matbay-Legacy
     author: string;
@@ -225,28 +225,21 @@ interface Song {
     <th>Description</th>
   </tr>
   <tr>
-    <td>SONG-add</td>
+    <td>CST-SONG-add</td>
     <td><ul><li>cstId: string</li><li>songData: Song</li></ul></td>
     <td><ul><li>result: ResponseStatus</li></ul></td>
     <td></td>
     <td> Ajoute une chanson dans une constitution. Une réponse donnera si la requête est un succès ou non. </td>
   </tr>
   <tr>
-    <td>SONG-remove</td>
+    <td>CST-SONG-remove</td>
     <td><ul><li>cstId: string</li><li>songID: number</li></ul></td>
     <td><ul><li>result: ResponseStatus</li></ul></td>
     <td></td>
     <td> Supprime une chanson dans une constitution. L'utilisateur peut seulement supprimer ses propres chansons. Une réponse donnera si la requête est un succès ou non. </td>
   </tr>
   <tr>
-    <td>SONG-get-user</td>
-    <td><ul><li>cstId: string</li><li>uid: id</li></ul></td>
-    <td></td>
-    <td><ul><li>songInfo: Song</li></ul></td>
-    <td> Abonne l'utilisateur aux chansons d'un utilisateur. Il doit être membre de la constitution.</td>
-  </tr>
-  <tr>
-    <td>SONG-get-all</td>
+    <td>CST-SONG-get-all</td>
     <td><ul><li>cstId: string</li></ul></td>
     <td></td>
     <td><ul><li>songInfo: Song</li></ul></td>
