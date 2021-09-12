@@ -245,6 +245,13 @@ interface Song {
     <td><ul><li>songInfo: Song</li></ul></td>
     <td> Abonne l'utilisateur aux chansons d'une constitution. Il doit être membre de la constitution. </td>
   </tr>
+  <tr>
+    <td>CST-SONG-unsubscribe</td>
+    <td><ul><li>cstId: string</li></ul></td>
+    <td></td>
+    <td></td>
+    <td> Supprime les mises à jours des chansons de la constitution demandée. </td>
+  </tr>
 </table>
 
 ## Modération
