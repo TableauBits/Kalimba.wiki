@@ -184,7 +184,7 @@ Les votes et les chansons seront disponible à partir de collection à part (res
   </tr>
   <tr>
     <td>CST-state</td>
-    <td><ul><li>state: number</li></ul></td>
+    <td><ul><li>id: string</li></ul><ul><li>state: number</li></ul></td>
     <td></td>
     <td><ul>(CST-update)<li>cstInfo: Constitution</li></ul></td>
     <td> Modifie l'état de la constitution. Seul le président peut apporter une modification </td>
