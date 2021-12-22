@@ -183,6 +183,13 @@ Les votes et les chansons seront disponible à partir de collection à part (res
     <td> Ajoute l'utilisateur à la liste des utilisateurs de la constitution</td>
   </tr>
   <tr>
+    <td>CST-state</td>
+    <td><ul><li>state: number</li></ul></td>
+    <td></td>
+    <td><ul>(CST-update)<li>cstInfo: Constitution</li></ul></td>
+    <td> Modifie l'état de la constitution. Seul le président peut apporter une modification </td>
+  </tr>
+  <tr>
     <td>CST-unsubscribe</td>
     <td><ul><li>ids: string[]</li></ul></td>
     <td></td>
