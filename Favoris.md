@@ -1,10 +1,12 @@
 # Principe
 
-TODO
+Une autre manière plus secondaire pour l'utilisateur de montrer son affection pour une chanson. Chaque utilisateur dispose de 8 favoris qu'il peut répartir comme il le souhaite, y compris pour ses propres chansons. Les favoris sont ensuite utilisés dans la période de résultat.
 
 # Module de votes
 
-TODO
+* Une collection "favoris" contient des objets ayant l'uid d'un utilisateur.
+* Chaque objet contient un array avec les ids des chansons favorites.
+* Durant la période de votes, l'utilisateur ne peut recevoir que ses propres favoris. Durant la période de résultats, il reçoit les résultats de tous les utilisateurs inscrits à la constitution.
 
 ## Interface
 
