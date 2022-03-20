@@ -15,7 +15,7 @@ Contient :
 interface Invite {
    id: string;
    createBy: string;
-   data: string;
+   date: string;
 }
 ```
 
@@ -34,5 +34,40 @@ interface Invite {
     <th>Response</th>
     <th>Subscribe Response</th>
     <th>Description</th>
+  </tr>
+  <tr>
+    <td>INVITE-check</td>
+    <td><ul><li>id: string</li></ul></td>
+    <td></td>
+    <td></td>
+    <td> Vérifie si l'invitation existe. </td>
+  </tr>
+  <tr>
+    <td>INVITE-delete</td>
+    <td><ul><li>id: string</li></ul></td>
+    <td></td>
+    <td></td>
+    <td> Supprime l'invitation spécifiée. </td>
+  </tr>
+  <tr>
+    <td>INVITE-get-all</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td> Récupère la liste des invitations. </td>
+  </tr>
+  <tr>
+    <td>INVITE-new</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td> Créé une nouvelle invitation. </td>
+  </tr>
+  <tr>
+    <td>INVITE-unsubscribe</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td> Supprime les mises à jours des invitations. </td>
   </tr>
 <table>
