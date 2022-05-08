@@ -9,22 +9,19 @@ Regroupe les chansons gagnantes des constitutions précédentes afin d'éviter d
 ## Interface
 
 ``` ts
-interface CstInfos {
+interface History {
    season: number;
    part: number;
    name: string;
-   // users: string[];
-   // type: ConstitutionType;   Peut-être plus tard
-}
-```
-
-``` ts
-interface History {
-   cstInfos: CstInfos;
    date: string;
-   victorySong: Song;
+   title: string;
+   platform: number;  // enum SongPlatform
+   url: string;
+   user: string;
+   author: string;
+   // users: string[];
+   // type: ConstitutionType;
 }
-```
 
 ## Requêtes WS
 
