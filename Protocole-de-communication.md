@@ -190,6 +190,13 @@ Les votes et les chansons seront disponible à partir de collection à part (res
     <td> Modifie l'état de la constitution. Seul le président peut apporter une modification </td>
   </tr>
   <tr>
+    <td>CST-NameURL</td>
+    <td><ul><li>id: string</li></ul><ul><li>name: string | undefined</li></ul><ul><li>url: string | undefined</li></ul></td>
+    <td></td>
+    <td><ul>(CST-update)<li>cstInfo: Constitution</li></ul></td>
+    <td> Modifie l'état de la constitution. Seul le président peut apporter une modification </td>
+  </tr>
+  <tr>
     <td>CST-unsubscribe</td>
     <td><ul><li>ids: string[]</li></ul></td>
     <td></td>
