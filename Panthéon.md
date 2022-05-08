@@ -8,7 +8,23 @@ Regroupe les chansons gagnantes des constitutions précédentes afin d'éviter d
 
 ## Interface
 
-`TODO`
+``` ts
+interface CstInfos {
+   season: number;
+   part: number;
+   name: string;
+   // users: string[];
+   // type: ConstitutionType;   Peut-être plus tard
+}
+```
+
+``` ts
+interface History {
+   cstInfos: CstInfos;
+   date: string;
+   victorySong: Song;
+}
+```
 
 ## Requêtes WS
 
