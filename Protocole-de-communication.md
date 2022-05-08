@@ -194,7 +194,7 @@ Les votes et les chansons seront disponible à partir de collection à part (res
     <td><ul><li>id: string</li></ul><ul><li>name: string | undefined</li></ul><ul><li>url: string | undefined</li></ul></td>
     <td></td>
     <td><ul>(CST-update)<li>cstInfo: Constitution</li></ul></td>
-    <td> Modifie l'état de la constitution. Seul le président peut apporter une modification </td>
+    <td> Modifie le nom et/ou l'URL de la playlist de la constitution. Seul le président peut apporter une modification </td>
   </tr>
   <tr>
     <td>CST-unsubscribe</td>
