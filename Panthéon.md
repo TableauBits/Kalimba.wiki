@@ -19,9 +19,10 @@ interface History {
    url: string;
    user: string;
    author: string;
-   // users: string[];
+   users: string[];
    // type: ConstitutionType;
 }
+```
 
 ## Requêtes WS
 
