@@ -17,6 +17,13 @@ interface Invite {
    createBy: string;
    date: string;
 }
+
+interface NewAccount {
+  uid: string;
+  displayName: string;
+  email: string;
+  photoURL: string;
+}
 ```
 
 ## Requêtes WS
