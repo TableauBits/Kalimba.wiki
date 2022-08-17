@@ -70,4 +70,11 @@ interface Invite {
     <td></td>
     <td> Supprime les mises à jours des invitations. </td>
   </tr>
+  <tr>
+    <td>INVITE-update</td>
+    <td></td>
+    <td></td>
+    <td><ul><li>status: "added" | "removed" | "modified"</li> <li>invite: Invite</li></ul></td>
+    <td> Met à jours les données du client. </td>
+  </tr>
 <table>
