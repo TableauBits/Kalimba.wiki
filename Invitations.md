@@ -44,10 +44,10 @@ interface NewAccount {
   </tr>
   <tr>
     <td>INVITE-check</td>
-    <td><ul><li>id: string</li></ul></td>
+    <td><ul><li>id: string</li><li>account: NewAccount</li></ul></td>
     <td><ul><li>status: ResponseStatus</li></ul></td>
     <td></td>
-    <td> Vérifie si l'invitation existe. La requête échoue si l'utilisateur a déjà un compte ou si l'id de l'invitation n'existe pas. </td>
+    <td> Vérifie si l'invitation existe et si c'est le cas, créer un compte pour l'utilisateur. La requête échoue si l'utilisateur a déjà un compte ou si l'id de l'invitation n'existe pas. </td>
   </tr>
   <tr>
     <td>INVITE-delete</td>
