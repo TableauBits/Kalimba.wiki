@@ -17,6 +17,11 @@ interface Invite {
    createBy: string;
    date: string;
 }
+
+interface Inviter {
+   displayName: string;
+   photoURL: string;
+}
 ```
 
 ## Requêtes WS
@@ -92,7 +97,7 @@ interface Invite {
     <td>/invite/:id</td>
     <td>GET</td>
     <td></td>
-    <td><ul><li>isValid: boolean</li><li>inviter: User</li></ul></td>
+    <td><ul><li>isValid: boolean</li><li>inviter: Inviter</li></ul></td>
     <td> Vérifie si l'invitation demandée est valide et si oui renvoie les informations de l'inviteur. </td>
   </tr>
   <tr>
