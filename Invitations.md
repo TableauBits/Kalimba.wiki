@@ -43,11 +43,11 @@ interface NewAccount {
     <th>Description</th>
   </tr>
   <tr>
-    <td>INVITE-check</td>
-    <td><ul><li>id: string</li><li>account: NewAccount</li></ul></td>
-    <td><ul><li>status: ResponseStatus</li></ul></td>
+    <td>INVITE-new</td>
     <td></td>
-    <td> Vérifie si l'invitation existe et si c'est le cas, créer un compte pour l'utilisateur. La requête échoue si l'utilisateur a déjà un compte ou si l'id de l'invitation n'existe pas. </td>
+    <td></td>
+    <td></td>
+    <td> Créé une nouvelle invitation. </td>
   </tr>
   <tr>
     <td>INVITE-delete</td>
@@ -64,11 +64,18 @@ interface NewAccount {
     <td> Récupère la liste des invitations. </td>
   </tr>
   <tr>
-    <td>INVITE-new</td>
+    <td>INVITE-update</td>
     <td></td>
     <td></td>
+    <td><ul><li>status: "added" | "removed" | "modified"</li> <li>invite: Invite</li></ul></td>
+    <td> Met à jours les données du client. </td>
+  </tr>
+  <tr>
+    <td>INVITE-check</td>
+    <td><ul><li>id: string</li><li>account: NewAccount</li></ul></td>
+    <td><ul><li>status: ResponseStatus</li></ul></td>
     <td></td>
-    <td> Créé une nouvelle invitation. </td>
+    <td> Vérifie si l'invitation existe et si c'est le cas, créer un compte pour l'utilisateur. La requête échoue si l'utilisateur a déjà un compte ou si l'id de l'invitation n'existe pas. </td>
   </tr>
   <tr>
     <td>INVITE-unsubscribe</td>
@@ -76,12 +83,5 @@ interface NewAccount {
     <td></td>
     <td></td>
     <td> Supprime les mises à jours des invitations. </td>
-  </tr>
-  <tr>
-    <td>INVITE-update</td>
-    <td></td>
-    <td></td>
-    <td><ul><li>status: "added" | "removed" | "modified"</li> <li>invite: Invite</li></ul></td>
-    <td> Met à jours les données du client. </td>
   </tr>
 <table>
