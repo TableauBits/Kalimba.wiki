@@ -22,6 +22,13 @@ interface Inviter {
    displayName: string;
    photoURL: string;
 }
+
+interface NewAccount {
+   uid: string;
+   email: string;
+   displayName: string;
+   photoURL: string;
+}
 ```
 
 ## Requêtes WS
@@ -103,8 +110,8 @@ interface Inviter {
   <tr>
     <td>/invite/:id</td>
     <td>POST</td>
-    <td><ul><li>idToken: string</li></ul></td>
+    <td><ul><li>newAccount: NewAccount</li></ul></td>
     <td><ul><li>response: ResponseStatus</li></ul></td>
-    <td> Transmet le idToken d'un compte google que l'utilisateur souhaite associer avec un nouveau compte créé. Le résultat de la création en renvoyé à l'utilisateur. </td>
+    <td> Transmet les informations pour la création d'un nouveau compte. Le résultat de la création en renvoyé à l'utilisateur. </td>
   </tr>
 </table>
