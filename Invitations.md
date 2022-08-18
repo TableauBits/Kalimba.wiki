@@ -17,13 +17,6 @@ interface Invite {
    createBy: string;
    date: string;
 }
-
-interface NewAccount {
-  uid: string;
-  displayName: string;
-  email: string;
-  photoURL: string;
-}
 ```
 
 ## Requêtes WS
@@ -78,3 +71,35 @@ interface NewAccount {
     <td> Supprime les mises à jours des invitations. </td>
   </tr>
 <table>
+
+## Requêtes HTTP
+<table>
+  <colgroup>
+    <col width="16%" />
+    <col width="12%" />
+    <col width="12%" />
+    <col width="18%" />
+    <col width="42%" />
+  </colgroup>
+  <tr>
+    <th>URL</th>
+    <th>HTTP verb</th>
+    <th>Body</th>
+    <th>Response</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>/invite/:id</td>
+    <td>GET</td>
+    <td></td>
+    <td><ul><li>isValid: boolean</li><li>inviter: User</li></ul></td>
+    <td> Vérifie si l'invitation demandée est valide et si oui renvoie les informations de l'inviteur. </td>
+  </tr>
+  <tr>
+    <td>/invite/:id</td>
+    <td>POST</td>
+    <td><ul><li>idToken: string</li></ul></td>
+    <td><ul><li>response: ResponseStatus</li></ul></td>
+    <td> Transmet le idToken d'un compte google que l'utilisateur souhaite associer avec un nouveau compte créé. Le résultat de la création en renvoyé à l'utilisateur. </td>
+  </tr>
+</table>
