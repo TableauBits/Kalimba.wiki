@@ -26,4 +26,47 @@ interface History {
 
 ## Requêtes WS
 
-`TODO`
+<table>
+  <colgroup>
+    <col width="16%" />
+    <col width="12%" />
+    <col width="12%" />
+    <col width="18%" />
+    <col width="42%" />
+  </colgroup>
+  <tr>
+    <th>Event</th>
+    <th>Request parameters</th>
+    <th>Response</th>
+    <th>Subscribe Response</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>PANTHEON-add</td>
+    <td></td>
+    <td></td>
+    <td><ul><li>pantheon: PantheonSong</li></ul></td>
+    <td> Récupère le Panthéon entier. </td>
+  </tr>
+  <tr>
+    <td>PANTHEON-get-all</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td> Récupère le Panthéon entier. </td>
+  </tr>
+  <tr>
+    <td> PANTHEON-update</td>
+    <td></td>
+    <td></td>
+    <td><ul><li>pantheon: PantheonSong</li></ul></td>
+    <td> Met à jours les données du client. </td>
+  </tr>
+  <tr>
+    <td>PANTHEON-unsubscribe</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td> Supprime les mises à jours du Panthéon. </td>
+  </tr>
+<table>
