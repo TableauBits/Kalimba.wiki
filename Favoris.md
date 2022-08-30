@@ -2,7 +2,7 @@
 
 Une autre manière plus secondaire pour l'utilisateur de montrer son affection pour une chanson. Chaque utilisateur dispose de 8 favoris qu'il peut répartir comme il le souhaite, y compris pour ses propres chansons. Les favoris sont ensuite utilisés dans la période de résultat.
 
-# Module de votes
+# Module de favoris
 
 * Une collection "favoris" contient des objets ayant l'uid d'un utilisateur.
 * Chaque objet contient un array avec les ids des chansons favorites.
@@ -34,28 +34,28 @@ interface UserFavorites {
     <th>Description</th>
   </tr>
   <tr>
-    <td>CST-FAV-add</td>
+    <td>CST-SONG-FAV-add</td>
     <td><ul><li>cstId: string</li><li> songId: number </li></ul></td>
     <td></td>
     <td></td>
     <td> Ajoute une chanson aux favoris de l'utilisateur. </td>
   </tr>
   <tr>
-    <td>CST-FAV-remove</td>
+    <td>CST-SONG-FAV-remove</td>
     <td><ul><li>cstId: string</li><li> songId: number </li></ul></td>
     <td></td>
     <td></td>
     <td> Retire une chanson aux favoris de l'utilisateur. </td>
   </tr>
   <tr>
-    <td>CST-FAV-get</td>
+    <td>CST-SONG-FAV-get</td>
     <td><ul><li>cstId: string</li></ul></td>
     <td></td>
     <td> <ul><li> userFavUpdate: UserFavorites </li></ul></td>
     <td> Récupère les favoris accessibles. </td>
   </tr>
   <tr>
-    <td>CST-FAV-unsubscribe</td>
+    <td>CST-SONG-FAV-unsubscribe</td>
     <td><ul><li>cstId: string</li></ul></td>
     <td></td>
     <td></td>
