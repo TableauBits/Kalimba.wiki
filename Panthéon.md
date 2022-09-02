@@ -46,7 +46,7 @@ interface History {
     <td></td>
     <td></td>
     <td><ul><li>pantheon: PantheonSong</li></ul></td>
-    <td> Récupère le Panthéon entier. </td>
+    <td> Ajoute une chansons gagnante au panthéon. </td>
   </tr>
   <tr>
     <td>PANTHEON-get-all</td>
