@@ -48,7 +48,7 @@ interface Rewind {
     <th>Description</th>
   </tr>
   <tr>
-    <td>RWD-get-year</td>
+    <td>RWD-get</td>
     <td><ul><li>uid: string</li><li>year: number</li></ul></td>
     <td></td>
     <td> <ul><li> rewindUpdate: Rewind </li></ul> </td>
